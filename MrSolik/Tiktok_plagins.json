@@ -1,16 +1,74 @@
-[
-  "http://beta.mitsu.tv/plugins/lumio.js",
-  "https://lampame.github.io/main/bo.js",
-  "https://lampame.github.io/main/kb.js",
-  "https://syvyj.github.io/studios_4lampa/likhtar.js",
-  "https://lampame.github.io/main/cw.js",
-  "http://cub.red/plugin/etor",
-  "https://lampame.github.io/main/pubtorr.js",
-  "https://cub.red/plugin/iptv",
-  "https://lampame.github.io/main/ttv.js",
-  "http://lampalampa.free.nf/interfaceymod.js",
-  "http://lampalampa.free.nf/ycardmod.js",
-  "http://lampalampa.free.nf/ymod.js",
-  "https://and7ey.github.io/lampa/head_filter.js",
-  "https://bodya-elven.github.io/different/hide_content.js"
-]
+{
+  "plugins": [
+    {
+      "name": "Lumio",
+      "url": "http://beta.mitsu.tv/plugins/lumio.js",
+      "description": "Плагін Lumio"
+    },
+    {
+      "name": "BO",
+      "url": "https://lampame.github.io/main/bo.js",
+      "description": ""
+    },
+    {
+      "name": "KB",
+      "url": "https://lampame.github.io/main/kb.js",
+      "description": ""
+    },
+    {
+      "name": "Likhtar",
+      "url": "https://syvyj.github.io/studios_4lampa/likhtar.js",
+      "description": ""
+    },
+    {
+      "name": "CW",
+      "url": "https://lampame.github.io/main/cw.js",
+      "description": ""
+    },
+    {
+      "name": "Etor",
+      "url": "http://cub.red/plugin/etor.js",
+      "description": ""
+    },
+    {
+      "name": "Pubtorr",
+      "url": "https://lampame.github.io/main/pubtorr.js",
+      "description": ""
+    },
+    {
+      "name": "IPTV",
+      "url": "https://cub.red/plugin/iptv.js",
+      "description": ""
+    },
+    {
+      "name": "TTV",
+      "url": "https://lampame.github.io/main/ttv.js",
+      "description": ""
+    },
+    {
+      "name": "Interface Ymod",
+      "url": "http://lampalampa.free.nf/interfaceymod.js",
+      "description": ""
+    },
+    {
+      "name": "Ycardmod",
+      "url": "http://lampalampa.free.nf/ycardmod.js",
+      "description": ""
+    },
+    {
+      "name": "Ymod",
+      "url": "http://lampalampa.free.nf/ymod.js",
+      "description": ""
+    },
+    {
+      "name": "Head Filter",
+      "url": "https://and7ey.github.io/lampa/head_filter.js",
+      "description": ""
+    },
+    {
+      "name": "Hide Content",
+      "url": "https://bodya-elven.github.io/different/hide_content.js",
+      "description": ""
+    }
+  ]
+}
